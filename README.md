@@ -1,3 +1,42 @@
+# Epstein Clicker - Ultimate Idle Tycoon Game
+
+**Epstein Clicker** is a state-of-the-art **browser-based incremental game** inspired by modern tycoon mechanics and satirical mystery. Developed for fans of *AdVenture Capitalist* and *Cookie Clicker*, this game challenges players to build an international empire from scratch.
+
+The core gameplay focuses on **Efficiency Optimization**. Players must decide whether to spend resources on immediate click power or long-term automated assets. Using a sleek, responsive interface, users can play on both **Desktop and Mobile** without any downloads. The game is optimized for "Unblocked" access, making it a top choice for players looking for high-quality entertainment during breaks. The balance mechanics are fine-tuned to ensure that there are no "dead zones" in progression, keeping the gameplay loop addictive and fast-paced.
+
+## Features
+
+- **Advanced Exponential Growth Engine**: Epstein Clicker features a custom-built **incremental economy engine** that simulates massive wealth accumulation. Unlike basic clickers, the game calculates **Return on Investment (ROI)** for every asset purchased.
+- **Multi-Tiered Asset Management System**: Master the art of the "shadow economy" with a stunt-like control over your investments.
+- **Immersive High-Stakes Tropical Environment**: The game visuals are centered around a high-definition **tropical island dashboard**.
+- **Prestige System & Global Customization**: Includes a **Prestige (Reset) System** for high replayability.
+
+## How to Play
+
+Start your journey with no setup required. Simply click the main "Influence" button to begin generating capital.
+
+- **Left Click**: Main interaction and capital generation.
+- **Number Keys (1-5)**: Quick-buy upgrades for different asset tiers.
+- **Space Bar**: Activate "Hyper-Click" mode (when meter is full).
+- **P Key**: Open the **Prestige Menu** to view potential reset bonuses.
+- **S Key**: Cloud-save your progress (Auto-save enabled every 60s).
+- **M Key**: Toggle the immersive ambient soundtrack.
+
+## Games Available
+
+- [Epstein Clicker](/) - Ultimate Idle Tycoon Game
+- Island Wealth Simulator
+- Elite Tycoon: Secret Files
+- Prestige Clicker 2.0
+
+## Contributing
+
+Feel free to fork this project and contribute improvements!
+
+## License
+
+MIT License
+
 # SoFlo Wheelie Life 游戏网站
 
 🎮 **官方网站**: [SoFlo Wheelie Life 官方网站](https://www.soflowheelielife.dev/)

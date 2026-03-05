@@ -1,6 +1,82 @@
-# SoFlo Wheelie Life - Comprehensive Game Information
+# SoFlo Wheelie Life & Epstein Clicker - Comprehensive Game Information
 
 > SoFlo Wheelie Life is a free online browser game where you perform motorcycle stunts and wheelies in a physics-based 3D action environment. Play instantly without download, directly in your web browser.
+
+## Epstein Clicker - Ultimate Idle Tycoon Game (Complete Game Information)
+
+### Overview
+Epstein Clicker is a state-of-the-art browser-based incremental game that combines tycoon mechanics with satirical mystery. Players build an international empire from scratch through efficient resource management and strategic upgrades.
+
+URL: https://epsteinclicker.dev
+
+### Core Features
+
+**Advanced Exponential Growth Engine**
+Features a custom-built incremental economy engine with Return on Investment (ROI) calculations for every asset purchased. Handles massive digits (Octillion, Nonillion) with zero lag.
+
+**Multi-Tiered Asset Management System**
+- Manual Taps: Increase "Influence Per Click" (IPC)
+- Passive Assets: Automate earnings with "Influence Per Second" (IPS)
+- Strategic Modifiers: Use hotkeys (1-4) to trigger time-limited "Boost Events"
+
+**Immersive High-Stakes Tropical Environment**
+High-definition tropical island dashboard that evolves from beach shack to high-tech underground complex. Neon-lit UI elements create a sense of mystery and global reach.
+
+**Prestige System & Global Customization**
+- Permanent Multipliers through "Retire" system
+- Unlockable avatars with unique buffs
+- Custom skins for clicker button and dashboard
+
+### How To Play
+
+**Controls**
+- Left Click: Generate capital/influence
+- Number Keys (1-5): Quick-buy upgrades
+- Space Bar: Activate "Hyper-Click" mode
+- P Key: Open Prestige Menu
+- S Key: Cloud-save progress
+- M Key: Toggle ambient soundtrack
+
+**Gameplay Strategy**
+Focus on "Network" upgrades early, then pivot to "Island Assets" for passive income. Combine active clicking with multiplier upgrades for optimal CPS (Clicks Per Second).
+
+### Technical Specifications
+
+**Minimum Requirements**
+- Browser: Chrome 80+, Firefox 75+, Edge 80+
+- RAM: 2GB
+- Storage: Local storage for save data
+- Internet: Not required after initial load
+
+**Recommended Requirements**
+- Latest Chrome or Firefox
+- 4GB+ RAM for optimal performance
+- Desktop or tablet device
+
+### Frequently Asked Questions
+
+**Is Epstein Clicker unblocked?**
+Yes, accessible on most networks as a web-based game.
+
+**How do I save my progress?**
+Game uses local storage and cloud-sync (every 60 seconds).
+
+**Can I play on mobile?**
+Yes, fully responsive touch-to-click interface.
+
+**Does the game have an ending?**
+Infinite gameplay with deep prestige system.
+
+### Related Games
+- Island Wealth Simulator
+- Elite Tycoon: Secret Files
+- Prestige Clicker 2.0
+
+### Legal Information
+- Privacy Policy: GDPR compliant data handling
+- Terms of Service: Fair use guidelines
+- Content Rating: 13+ for thematic elements
+
 
 ## Game Overview
 

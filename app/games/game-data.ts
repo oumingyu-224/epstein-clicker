@@ -7,12 +7,19 @@ export interface Game {
 }
 
 export const games: Record<string, Game> = {
+  "epstein-clicker": {
+    id: "epstein-clicker",
+    title: "Epstein Clicker",
+    description: "Play Epstein Clicker - the ultimate idle tycoon game! Build your empire, manage assets, and dominate the global economy. Free browser-based incremental game with no downloads.",
+    image: "/assets/epstein-clicker-howto.jpg",
+    url: "/",
+  },
   "soFlo-wheelie-life": {
     id: "soFlo-wheelie-life",
     title: "SoFlo Wheelie Life",
     description: "Experience motorcycle stunts on the streets of South Florida in SoFlo Wheelie Life, where you challenge yourself to wheelie.Enjoy the thrill of balance!",
     image: "/assets/soflowheelielife-howto.jpg",
-    url: "/",
+    url: "/soflo-wheelie-life",
   },
   "street-wheelie": {
     id: "street-wheelie",
@@ -41,6 +48,3 @@ export const games: Record<string, Game> = {
 export function getOtherGames(): Game[] {
   return Object.values(games);
 }
-
-
-

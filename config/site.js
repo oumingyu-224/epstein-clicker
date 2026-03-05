@@ -1,16 +1,16 @@
 export const siteConfig = {
-  name: "SoFlo Wheelie Life",
-  description: "Experience motorcycle stunts on the streets of South Florida in SoFlo Wheelie Life, where you challenge yourself to wheelie.Enjoy the thrill of balance!",
-  domain: "soFlowheelielife.dev",
-  url: "https://www.soflowheelielife.dev/",
-  email: "support@soflowheelielife.dev",
-  author: "SoFlo Wheelie Life",
+  name: "Epstein Clicker",
+  description: "Play Epstein Clicker - the ultimate idle tycoon game! Build your empire, manage assets, and dominate the global economy. Free browser-based incremental game with no downloads.",
+  domain: "epsteinclicker.dev",
+  url: "https://epsteinclicker.dev/",
+  email: "support@epsteinclicker.dev",
+  author: "Epstein Clicker Project",
   social: {
-    twitter: "soFlowheelielife",
-    facebook: "soFlowheelielife",
+    twitter: "epsteinclicker",
+    facebook: "epsteinclicker",
   },
   metadata: {
-    keywords: ["SoFlo Wheelie Life", "online game", "free game"],
+    keywords: ["epstein clicker", "idle game", "clicker game", "unblocked games", "incremental game", "tycoon game", "browser games", "free games", "online games", "prestige system"],
     themeColor: "#ffffff",
     manifestPath: "/assets/img/site.webmanifest",
   },
@@ -22,6 +22,6 @@ export const siteConfig = {
       apple: "/assets/img/apple-touch-icon.png",
       // safari: "/assets/img/safari-pinned-tab.svg",
     },
-    og: "/assets/img/soFlowheelielife-og-image.png",
+    og: "/assets/img/epstein-clicker-og-image.png",
   },
 };

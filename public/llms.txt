@@ -57,3 +57,51 @@ SoFlo Wheelie Life is a motorcycle stunt game featuring physics-based gameplay. 
 SoFlo Wheelie Life offers a unique physics-based gameplay experience where players perform motorcycle stunts and wheelies on the streets of South Florida. Master the art of balance and timing across varied terrain. Each map offers unique strategic opportunities, creating a thrilling yet challenging stunt experience.
 
 While the game's high difficulty level may challenge newcomers, mastering our unique physics system delivers a deeply satisfying experience. Play directly in your browser - no downloads needed, just pure motorcycle stunt action that keeps you coming back for more.
+
+# Epstein Clicker - Ultimate Idle Tycoon Game (SEO Optimized)
+
+## Core Concept
+Epstein Clicker is a state-of-the-art browser-based incremental game inspired by modern tycoon mechanics and satirical mystery. Developed for fans of AdVenture Capitalist and Cookie Clicker, this game challenges players to build an international empire from scratch.
+
+## Gameplay Mechanics
+- Advanced Exponential Growth Engine with ROI calculations
+- Multi-Tiered Asset Management System
+- Immersive High-Stakes Tropical Environment
+- Prestige System & Global Customization
+
+## Game Controls
+- Left Click: Main interaction and capital generation
+- Number Keys (1-5): Quick-buy upgrades for different asset tiers
+- Space Bar: Activate "Hyper-Click" mode (when meter is full)
+- P Key: Open the Prestige Menu to view potential reset bonuses
+- S Key: Cloud-save your progress (Auto-save enabled every 60s)
+- M Key: Toggle the immersive ambient soundtrack
+
+## Target Keywords
+- epstein clicker
+- idle tycoon game
+- unblocked clicker games
+- free incremental games
+- browser tycoon games
+- prestige clicker system
+- ROI upgrade calculator
+- tropical island game theme
+
+## Unique Features
+- Custom-built incremental economy engine that simulates massive wealth accumulation
+- Calculates Return on Investment (ROI) for every asset purchased
+- High-definition tropical island dashboard theme
+- Time-limited "Boost Events" like legal settlements or media blackout bonuses
+- Permanent Multipliers gained through the Prestige System
+- Unlockable avatars and custom skins for personalization
+
+## Technical Details
+- Lightweight (under 5MB)
+- No Flash required
+- HTML5/Canvas based
+- Fully responsive touch-to-click interface for mobile
+- Local storage and cloud-sync for saving progress
+- Cross-platform compatibility (Desktop and Mobile)
+
+## Game Philosophy
+Focuses on Efficiency Optimization, where players must decide whether to spend resources on immediate click power or long-term automated assets. The balance mechanics are fine-tuned to ensure that there are no "dead zones" in progression, keeping the gameplay loop addictive and fast-paced.

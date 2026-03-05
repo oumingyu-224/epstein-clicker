@@ -1,13 +1,28 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  eslint: {
-    ignoreDuringBuilds: true,
+  experimental: {
+    serverComponentsExternalPackages: ["sharp", "zlib"],
   },
-  images: { unoptimized: true },
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "**",
+      },
+      {
+        protocol: "http",
+        hostname: "**",
+      },
+    ],
+  },
   async rewrites() {
     return [
       {
-        source: '/soflo-wheelie-life.embed',
+        source: '/epsteinclicker.embed',
+        destination: '/game/epsteinclicker/index.html',
+      },
+      {
+        source: '/sofloWheelieLife.embed',
         destination: '/game/soFlowheelielife/index.html',
       },
       {
@@ -22,10 +37,8 @@ const nextConfig = {
         source: '/wheelie-life.embed',
         destination: '/game/wheelielife/index.html',
       },
-    ]
-  }
+    ];
+  },
 };
 
 module.exports = nextConfig;
-
-
